@@ -1,0 +1,155 @@
+body {
+  margin: 0;
+}
+
+.login-section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  height: 75vh;
+  background-color: #f1dbce;
+  font-family: "Inter", sans-serif;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  max-width: 50%;
+  padding: 20px;
+}
+
+form label {
+  margin-bottom: 15px;
+  color: #000;
+  font-weight: bold;
+}
+
+form input {
+  margin-bottom: 50px;
+  padding: 10px;
+  border: 1px solid #7f7f7f;
+  border-radius: 8px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  font-family: inherit;
+}
+
+#password {
+  margin-bottom: 20px;
+}
+
+form a,
+form button {
+  align-self: center;
+}
+
+form a {
+  margin: 10px;
+  color: #000;
+  font-weight: normal;
+}
+
+form button {
+  margin: 20px;
+  background-color: #37634c;
+  color: #fff;
+  font-weight: bold;
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 15px 30px;
+  border: 1px solid #000;
+  border-radius: 8px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+p strong a {
+  color: #000000;
+  font-weight: bold;
+}
+
+#required-fields {
+  font-size: 0.9rem;
+  align-self: flex-start;
+  text-align: left;
+  margin-left: 10%;
+}
+
+.newsletter-content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 5vh;
+  background-color: #ad9046;
+}
+
+.newsletter-content p {
+  font-size: 1rem;
+  margin: 0 10px;
+  color: #ffffff;
+  font-weight: Bold;
+  text-align: center;
+}
+
+.newsletter-content img {
+  height: 1.9rem;
+  margin-right: 10px;
+}
+
+.newsletter-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: Bold;
+}
+
+h2 {
+  font-size: 2.5rem;
+  margin: 1rem;
+  color: #000000;
+  font-family: "Inter", sans-serif;
+  font-weight: bold;
+}
+
+p {
+  font-size: 1rem;
+  margin-top: 0rem;
+  margin-bottom: 2rem;
+  margin-left: 15%;
+  margin-right: 15%;
+  color: #000000;
+  font-family: "Inter", sans-serif;
+  font-weight: normal;
+  text-align: center;
+}
+
+.Flower-icon-Bottom-Left,
+.Flower-icon-Bottom-Right,
+.Flower-icon_Top-Left,
+.Flower-icon_Top-Right {
+  position: absolute;
+  width: 150px;
+}
+
+.Flower-icon_Top-Left {
+  top: -2px;
+  left: 0;
+}
+
+.Flower-icon_Top-Right {
+  top: 0;
+  right: 0;
+}
+
+.Flower-icon-Bottom-Left {
+  bottom: 0;
+  left: 0;
+}
+
+.Flower-icon-Bottom-Right {
+  bottom: 0;
+  right: 0;
+}

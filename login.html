@@ -3,56 +3,49 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css" />
+    <link href="login_Style.css" rel="stylesheet" type="text/css" />
     <title>Book Lovers Login</title>
   </head>
   <body>
+    <!-- -- Header -- -->
 
     <section class="login-section">
       <h2>Se connecter</h2>
-      <p>Pour commander des articles et accéder à votre espace personnel : vos commandes et achats, vos préférences client.</p>
+      <p>
+        Pour commander des articles et accéder à votre espace personnel : vos commandes et achats, vos préférences
+        client.
+      </p>
       <form action="login.php" method="POST">
-        <label for="email">Nom d'utilisateur :</label>
-        <input type="text" id="email" name="email" placeholder="Entrez votre email" required />
+        <label for="email">Email* :</label>
+        <input type="email" id="email" name="email" placeholder="Entrez votre email" required />
 
-        <label for="password">Mot de passe :</label>
+        <label for="password">Mot de passe* :</label>
         <input type="password" id="password" name="password" placeholder="Entrez votre mot de passe" required />
 
         <a href="forgot_password.html">Mot de passe oublié ?</a>
 
-        <button type="submit">Se connecter</button>
+        <button type="submit">Se Connecter</button>
       </form>
-      <p>Vous n'avez pas encore de compte ? <strong><a href="register.html">Inscrivez-vous</a></strong> gratuitement</p>
-      <p>Les données obligatoires sont marquées d'un *</p>
+      <p>
+        Vous n'avez pas encore de compte ?
+        <strong><a href="register.html">Inscrivez-vous</a></strong>
+        gratuitement.
+      </p>
+      <p id="required-fields">Les données obligatoires sont marquées d'un *</p>
+
+      <img src="Images/fleurs_Bottom_Left.png" alt="Flower Icon" class="Flower-icon-Bottom-Left" />
+      <img src="Images/fleurs_Bottom_Right.png" alt="Flower Icon" class="Flower-icon-Bottom-Right" />
+      <img src="Images/fleurs_Top_Left.png" alt="Flower Icon" class="Flower-icon_Top-Left" />
+      <img src="Images/fleurs_Top_Right.png" alt="Flower Icon" class="Flower-icon_Top-Right" />
     </section>
 
     <a href="newsletter.html" class="newsletter-link">
-        <div class="newsletter-content">
-            <img src="newsletter-icon.png" alt="Newsletter Icon" />
-            <p>ABONNEZ-VOUS À NOTRE NEWSLETTER</p>
-        </div>
+      <div class="newsletter-content">
+        <img src="Images/icon_newsletter.png" alt="Newsletter Icon" />
+        <p>ABONNEZ-VOUS À NOTRE NEWSLETTER</p>
+      </div>
     </a>
 
-    <nav>
-      <ul>
-        <li><a href="#index.html">Accueil</a></li>
-        <li><a href="#categorie.html">Catégorie</a></li>
-        <li><a href="#favoris.html">Favoris</a></li>
-        <li><a href="#evenements.html">Événements</a></li>
-        <li><a href="librerie.html">La Librerie</a></li>
-        <li><a href="conecter.html">Se connecter</a></li>
-        <li><a href="panier.html">Mon panier</a></li>
-      </ul>
-    </nav>
-
-    <header>
-      <div>
-        <h1>Book Lovers</h1>
-        <p>Rechercher</p>
-        <p>Mes favoris</p>
-        <p>Se connecter</p>
-        <p>Mon panier</p>
-      </div>
-    </header>
+    <!-- -- footer -- -->
   </body>
 </html>
