@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+}
+
+footer {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: #123C32;
+    font-family: "Inter", sans-serif;
+}
+
+.footer-section {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.mention-legales {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 30px;
+    margin: 30px;
+}
+
+.footer-logo img {
+    height: 100px;
+}
+
+a {
+    color: #F9C866;
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+    font-weight: normal;
+}
+
+
+p {
+    font-size: 1rem;
+    margin-top: 0rem;
+    margin-bottom: 2rem;
+    margin-left: 15%;
+    margin-right: 15%;
+    color: #000000;
+    font-family: "Inter", sans-serif;
+    font-weight: normal;
+    text-align: center;
+}
