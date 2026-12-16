@@ -1,17 +1,48 @@
 <header class="site-header">
-    <a href="index.html" class="site-header-logo">
-        <img src="Images/logo_librairie.png" alt="Book Lovers" />
-    </a>
+    <div class="header-top">
+      <div class="logo">
+        <img src="Images/logo_librairie.svg" alt="Logo de la librairie" height="100" width="500">
+      </div>
 
-    <nav>
+      <div class="search-bar">
+        <form>
+          <button type="submit" aria-label="Lancer la recherche">
+            <img src="Images/Search_Icons_UIA.png" alt="" height="20" width="20">
+          </button>
+          <input type="search" placeholder="Rechercher" aria-label="Rechercher">
+        </form>
+      </div>
+
+      <div class="header-actions">
+        <div class="favori">
+          <button class="coeur-btn" type="button" aria-label="Mes favoris">
+            <img src="Images/coeur.png" alt="" class="livre-coeur" height="20" width="20">
+          </button>
+          <p>Mes favoris</p>
+        </div>
+
+        <div class="connection">
+          <img src="Images/Reseaux_Sociaux/facebook.png" alt="Facebook" height="20" width="20">
+          <img src="Images/Reseaux_Sociaux/instagram.png" alt="Instagram" height="20" width="20">
+          <p>Se connecter</p>
+        </div>
+
+        <div class="panier">
+          <img src="Images/shopping-bag.svg" alt="Panier" height="20" width="20">
+          <p>Mon panier</p>
+        </div>
+      </div>
+    </div>
+
+    <nav class="menu">
         <ul>
             <li><a href="index.html">Accueil</a></li>
             <li><a href="categorie.html">Catégorie</a></li>
+            <li><a href="Pages/html/favoris.html">Favoris</a></li>
             <li><a href="evenements.html">Événements</a></li>
             <li><a href="Pages/html/la_librairie.html">La Librairie</a></li>
             <li><a href="Pages/html/login.html">Se connecter</a></li>
             <li><a href="panier.html">Mon panier</a></li>
-            <li><a href="Pages/html/favoris.html">Mes favoris</a></li>
         </ul>
     </nav>
 </header>
