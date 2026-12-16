@@ -1,4 +1,34 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Montserrat", Arial, sans-serif;
+  color: #000;
+  background: #fff;
+}
+
+/* Menu */
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin: 0;
+  padding: 16px;
+  list-style: none;
+}
+
+nav a {
+  color: #000;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover { text-decoration: underline; }
+
+/* Carrousel */
 .carousel {
+  width: 84%;
   max-width: 1000px;
   margin: 0 auto;
 }
@@ -15,12 +45,12 @@
 .carousel-track img {
   flex: 0 0 100%;
   width: 100%;
-  aspect-ratio: 12 / 5;   
-  object-fit: cover;        
+  aspect-ratio: 12 / 5;
+  object-fit: cover;
   scroll-snap-align: start;
 }
 
-/* Flèches et points sous l'image */
+/* switch d'images */
 .carousel-controls,
 .carousel-dots {
   display: flex;
@@ -64,4 +94,121 @@
   background: #e3d0c3;
 }
 
-.carousel-controls .dot.active { background: #111; }
+.carousel-controls .dot.active {
+  width: 16px;
+  height: 16px;
+  background: #111;
+}
+
+/* Top du moment */
+.top_du_moment {
+  margin-top: 64px;
+  padding: 0 16px 24px;
+  text-align: center;
+  background: linear-gradient(to bottom, #fff 100px, #f1ddd0 100%);
+}
+
+.top_du_moment h2 {
+  margin: 0 0 32px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.etoile { color: #fff200; }
+
+.livres {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* centre aussi la dernière ligne */
+  gap: 32px 48px;
+  max-width: 888px;
+  margin: 0 auto;
+}
+
+.livre {
+  width: 264px;
+  padding: 24px 17px 12px;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  background: #fff;
+  border-radius: 12px;
+}
+
+/* Au départ, on cache tout à partir du 4e livre */
+.top_du_moment:not(.ouvert) .livre:nth-child(n + 4) { display: none; }
+
+.couverture {
+  position: relative;
+  width: 155px;
+  height: 232px;
+  margin: 0 auto 24px;
+}
+
+.couverture > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #eee;
+}
+
+.coeur-btn {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.livre-coeur {
+  display: block;
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.livre h3 {
+  min-height: 42px;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.2;
+}
+
+.livre p { margin: 0 0 6px; }
+
+.auteur { font-size: 12px; }
+
+.prix {
+  font-size: 12px;
+  font-weight: 600;
+  color: #444;
+}
+
+/* Bouton Voir plus / Voir moins */
+.voir-plus {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  width: 146px;
+  margin-top: 26px;
+  padding: 6px 0 8px;
+  border: 1px solid #222;
+  border-radius: 999px;
+  background: transparent;
+  font-family: inherit;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.voir-plus svg {
+  width: 30px;
+  height: 12px;
+  fill: none;
+  stroke: #222;
+  stroke-width: 1.5;
+}
+
+.ouvert .voir-plus svg { transform: rotate(180deg); }
