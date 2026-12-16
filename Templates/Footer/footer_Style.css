@@ -3,53 +3,97 @@ body {
 }
 
 footer {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: flex-start;
-    background-color: #123C32;
+    background-color: #213B33;
     font-family: "Inter", sans-serif;
+    color: #FFFFFF;
+    padding: 60px 40px 30px;
+}
+
+footer a {
+    color: #E9C25E;
+    font-size: 1.4rem;
+}
+
+footer a:hover {
+    opacity: 0.75;
+}
+
+footer p {
+    margin: 0;
+    font-size: 1.4rem;
+    color: #FFFFFF;
 }
 
 .footer-section {
     display: flex;
     flex-direction: row;
+    align-items: stretch;
+}
+
+.footer-logo {
+    flex: 1.5;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding-right: 40px;
+}
+
+.footer-logo img {
+    height: 110px;
+    margin-bottom: 50px;
+}
+
+.footer-logo a,
+.footer-logo p {
+    margin-left: 55px;
+}
+
+.footer-links {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 20px 40px;
+    border-left: 2px solid #FFFFFF;
+    max-height: 200px;
+}
+
+.ReseauxSociaux {
+    display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    justify-content: center;
-    padding: 20px;
+    gap: 15px;
+}
+
+.ReseauxSociaux img {
+    height: 26px;
+    display: block;
+}
+
+.paybox-icon {
+    height: 40px;
+    background-color: #FFFFFF;
+    padding: 10px 20px;
+    border-radius: 10px;
 }
 
 .mention-legales {
     display: flex;
-    flex-direction: row;
-    align-items: center;
     justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+    margin: 60px 0 50px;
+}
+
+.copyright {
     text-align: center;
-    gap: 30px;
-    margin: 30px;
+    font-size: 1.3rem;
+    margin-bottom: 25px;
 }
 
-.footer-logo img {
-    height: 100px;
-}
-
-a {
-    color: #F9C866;
-    text-decoration: none;
-    font-family: "Inter", sans-serif;
-    font-weight: normal;
-}
-
-
-p {
-    font-size: 1rem;
-    margin-top: 0rem;
-    margin-bottom: 2rem;
-    margin-left: 15%;
-    margin-right: 15%;
-    color: #000000;
-    font-family: "Inter", sans-serif;
-    font-weight: normal;
-    text-align: center;
+.social-icon {
+    height: 26px;
+    display: block;
 }
