@@ -70,8 +70,8 @@ body {
     gap: 10px;
     flex: 0 1 300px;
     max-width: 300px;
-    margin: 0 0 0 auto;
-    padding: 10px 18px;
+    margin: 0 170px 0 auto;
+    padding: 12px 18px;
     border: none;
     border-radius: 30px;
     background-color: #FFFFFF;
@@ -115,15 +115,15 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 36px;
-    height: 36px;
+    width: 20px;
+    height: 20px;
     border-radius: 50%;
     background-color: #FFFFFF;
 }
 
 .favori-rond img {
-    width: 20px;
-    height: 20px;
+    width: 11px;
+    height: 11px;
 }
 
 .reseaux {
@@ -255,6 +255,10 @@ body {
     .separateur,
     .reseaux {
         display: none;
+    }
+
+    .site-header .search-bar {
+        margin-right: -10px; /* évite qu'elle colle aux icônes */
     }
 }
 
