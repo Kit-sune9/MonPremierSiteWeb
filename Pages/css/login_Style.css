@@ -6,7 +6,7 @@ body {
   position: relative;
   display: flex;
   flex-direction: column;
-  align-items: center;  
+  align-items: center;
   justify-content: flex-start;
   background-color: #f1dbce;
   font-family: "Inter", sans-serif;

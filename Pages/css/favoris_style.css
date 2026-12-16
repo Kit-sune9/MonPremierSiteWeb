@@ -21,16 +21,16 @@ header {
   text-align: center;
   margin-bottom: 2.5rem;
   padding-bottom: 1.5rem;
-  border-bottom: 1px solid #DDD6C8;
+  border-bottom: 1px solid #000000;
 }
 
 header h1 {
   font-size: 2rem;
-  color: #8B3A3A;
+  color: #000000;
 }
 
 header p {
-  color: #666;
+  color: #000000;
   margin-top: 0.3rem;
 }
 
@@ -43,7 +43,10 @@ header p {
 
 .livre {
   background-color: #FFF;
-  border: 1px solid #E4DDD0;
+  
+  position: relative; 
+  padding-bottom: 20px;
+  
   border-radius: 8px;
   padding: 1.2rem 1.5rem;
   display: flex;
@@ -52,6 +55,25 @@ header p {
   gap: 1rem;
 }
 
+
+.coeur-btn {
+    position: absolute;
+    right: 25px;
+    bottom: 20px;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    line-height: 0;
+    
+}
+
+.livre-coeur {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    display: block;
+}
 .livre h2 {
   font-size: 1.2rem;
   margin-bottom: 0.2rem;
@@ -74,7 +96,11 @@ header p {
   font-weight: bold;
   font-size: 1.05rem;
 }
-
+.livre-img {
+  width: 70px;
+  height: auto;
+  border-radius: 4px;
+}
 .btn {
   text-decoration: none;
   background-color: #133F35;
@@ -84,8 +110,9 @@ header p {
   font-size: 0.9rem;
 }
 
+
 .btn:hover {
-  background-color: #6E2C2C;
+  color: #1e6353;
 }
 
 footer {
@@ -95,7 +122,11 @@ footer {
   font-size: 0.85rem;
   color: #777;
 }
-
+.fiche {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
 @media (max-width: 500px) {
   .livre {
     flex-direction: column;
