@@ -13,7 +13,7 @@
         <li><a href="#categorie.html">Catégorie</a></li>
         <li><a href="#favoris.html">Favoris</a></li>
         <li><a href="#evenements.html">Événements</a></li>
-        <li><a href="librerie.html">La Librerie</a></li>
+        <li><a href="Pages/html/la_librairie.html">La Librairie</a></li>
         <li><a href="Pages/html/login.html">Se connecter</a></li>
         <li><a href="panier.html">Mon panier</a></li>
         <li><a href="Pages/html/favoris.html">Mes favoris</a></li>
@@ -21,36 +21,55 @@
     </nav>
 
     <header>
-      
-
       <div class="carousel" aria-label="Galerie d'images">
-  <div class="carousel-track">
-    <img src="Images/slide1.jpg" alt="Description 1" />
-    <img src="Images/slide2.webp" alt="Description 2" />
-    <img src="Images/slide3.webp" alt="Description 3" />
-    <img src="Images/slide4.webp" alt="Description 4" />
-    <img src="Images/slide5.webp" alt="Description 5" />
+        <div class="carousel-track">
+          <img src="Images/slide1.jpg" alt="Description 1" />
+          <img src="Images/slide2.webp" alt="Description 2" />
+          <img src="Images/slide3.webp" alt="Description 3" />
+          <img src="Images/slide4.webp" alt="Description 4" />
+          <img src="Images/slide5.webp" alt="Description 5" />
+        </div>
 
-  </div>
-  <button class="prev" type="button" aria-label="Image précédente">‹</button>
-  <button class="next" type="button" aria-label="Image suivante">›</button>
-</div>
-
-
-
-<script>
-  const carousel = document.querySelector('.carousel');
-  const track = carousel.querySelector('.carousel-track');
-  const step = () => track.clientWidth;
-
-  carousel.querySelector('.prev').addEventListener('click', () => {
-    track.scrollBy({ left: -step(), behavior: 'smooth' });
-  });
-  carousel.querySelector('.next').addEventListener('click', () => {
-    track.scrollBy({ left: step(), behavior: 'smooth' });
-  });
-</script>
-
+        <div class="carousel-controls">
+          <button class="prev" type="button" aria-label="Image précédente">
+            <svg viewBox="0 0 12 22"><path d="M11 1 1 11l10 10" /></svg>
+          </button>
+          <div class="carousel-dots"></div>
+          <button class="next" type="button" aria-label="Image suivante">
+            <svg viewBox="0 0 12 22"><path d="m1 1 10 10L1 21" /></svg>
+          </button>
+        </div>
+      </div>
     </header>
+
+    <script>
+      const carousel = document.querySelector('.carousel');
+      const track = carousel.querySelector('.carousel-track');
+      const dotsBox = carousel.querySelector('.carousel-dots');
+      const count = track.children.length;
+
+      const current = () => Math.round(track.scrollLeft / track.clientWidth);
+      const goTo = (i) =>
+        track.scrollTo({ left: ((i + count) % count) * track.clientWidth, behavior: 'smooth' });
+
+      // Un point par image
+      const dots = Array.from({ length: count }, (_, i) => {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'dot';
+        dot.setAttribute('aria-label', `Image ${i + 1}`);
+        dot.addEventListener('click', () => goTo(i));
+        dotsBox.appendChild(dot);
+        return dot;
+      });
+
+      const update = () =>
+        dots.forEach((dot, i) => dot.classList.toggle('active', i === current()));
+
+      carousel.querySelector('.prev').addEventListener('click', () => goTo(current() - 1));
+      carousel.querySelector('.next').addEventListener('click', () => goTo(current() + 1));
+      track.addEventListener('scroll', update);
+      update();
+    </script>
   </body>
 </html>

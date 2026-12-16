@@ -1,44 +1,67 @@
-
 .carousel {
-position: relative;
-max-width: 1000px;
-overflow: hidden;
-border-radius: 12px;
+  max-width: 1000px;
+  margin: 0 auto;
 }
 
 .carousel-track {
-display: flex;
-overflow-x: auto;
-scroll-snap-type: x mandatory;
-scroll-behavior: smooth;
-scrollbar-width: none;
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
 }
 
-.carousel-track::-webkit-scrollbar {
-display: none;
-}
+.carousel-track::-webkit-scrollbar { display: none; }
 
 .carousel-track img {
-flex: 0 0 100%;
-width: 100%;
-height: 380px; /* ou ex. 500px */
-object-fit: contain;
-scroll-snap-align: start;
+  flex: 0 0 100%;
+  width: 100%;
+  aspect-ratio: 12 / 5;   
+  object-fit: cover;        
+  scroll-snap-align: start;
 }
 
-.carousel button {
-position: absolute;
-top: 50%;
-transform: translateY(-50%);
-background: rgba(0, 0, 0, 0.55);
-color: #fff;
-border: 0;
-width: 40px;
-height: 40px;
-border-radius: 50%;
-font-size: 24px;
-cursor: pointer;
+/* Flèches et points sous l'image */
+.carousel-controls,
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-.prev { left: 12px; }
-.next { right: 12px; }
+.carousel-controls {
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.carousel-dots { gap: 14px; }
+
+.carousel-controls button {
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  background: transparent;
+}
+
+.prev, .next {
+  width: 24px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+}
+
+.prev svg, .next svg {
+  width: 12px;
+  height: 22px;
+  fill: none;
+  stroke: #444;
+  stroke-width: 1.5;
+}
+
+.carousel-controls .dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #e3d0c3;
+}
+
+.carousel-controls .dot.active { background: #111; }
