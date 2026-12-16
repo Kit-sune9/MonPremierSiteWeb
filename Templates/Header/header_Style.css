@@ -7,7 +7,7 @@ body {
 .site-header {
     position: relative;
     z-index: 100;
-    background-color: #213B33;
+    background-color: #133F35;
     font-family: "Inter", sans-serif;
     color: #FFFFFF;
 }
@@ -70,7 +70,7 @@ body {
     gap: 10px;
     flex: 0 1 300px;
     max-width: 300px;
-    margin: 0 170px 0 auto;
+    margin: 0 350px 0 auto;
     padding: 12px 18px;
     border: none;
     border-radius: 30px;
