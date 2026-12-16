@@ -1,0 +1,45 @@
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 15px 40px;
+    background-color: #213B33;
+    font-family: "Inter", sans-serif;
+}
+
+.site-header-logo img {
+    height: 60px;
+    display: block;
+}
+
+.site-header ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.site-header a {
+    color: #E9C25E;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+.site-header a:hover {
+    opacity: 0.75;
+}
+
+@media (max-width: 900px) {
+    .site-header {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+
+    .site-header ul {
+        justify-content: center;
+        gap: 15px;
+    }
+}
