@@ -9,27 +9,32 @@ body {
   background-color: #f1dbce;
   color: #222;
   line-height: 1.5;
-  padding: 2rem 1rem;
 }
 
-header, main, footer {
+.page-title, main {
   max-width: 700px;
   margin: 0 auto;
+  padding: 0 1rem;
 }
 
-header {
+main {
+  padding-bottom: 3rem;
+}
+
+.page-title {
   text-align: center;
+  margin-top: 2rem;
   margin-bottom: 2.5rem;
   padding-bottom: 1.5rem;
   border-bottom: 1px solid #000000;
 }
 
-header h1 {
+.page-title h1 {
   font-size: 2rem;
   color: #000000;
 }
 
-header p {
+.page-title p {
   color: #000000;
   margin-top: 0.3rem;
 }
@@ -115,13 +120,6 @@ header p {
   color: #1e6353;
 }
 
-footer {
-  text-align: center;
-  margin-top: 3rem;
-  font-family: Arial, sans-serif;
-  font-size: 0.85rem;
-  color: #777;
-}
 .fiche {
   display: flex;
   align-items: center;
