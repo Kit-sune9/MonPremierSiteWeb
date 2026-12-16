@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="Login_Style.css" />
+    <link href="style.css" rel="stylesheet" type="text/css" />
     <title>Book Lovers WEB</title>
   </head>
   <body>
@@ -21,13 +21,36 @@
     </nav>
 
     <header>
-      <div>
-        <h1>Book Lovers</h1>
-        <p>Rechercher</p>
-        <p>Mes favoris</p>
-        <p>Se connecter</p>
-        <p>Mon panier</p>
-      </div>
+      
+
+      <div class="carousel" aria-label="Galerie d'images">
+  <div class="carousel-track">
+    <img src="Images/slide1.jpg" alt="Description 1" />
+    <img src="Images/slide2.webp" alt="Description 2" />
+    <img src="Images/slide3.webp" alt="Description 3" />
+    <img src="Images/slide4.webp" alt="Description 4" />
+    <img src="Images/slide5.webp" alt="Description 5" />
+
+  </div>
+  <button class="prev" type="button" aria-label="Image précédente">‹</button>
+  <button class="next" type="button" aria-label="Image suivante">›</button>
+</div>
+
+
+
+<script>
+  const carousel = document.querySelector('.carousel');
+  const track = carousel.querySelector('.carousel-track');
+  const step = () => track.clientWidth;
+
+  carousel.querySelector('.prev').addEventListener('click', () => {
+    track.scrollBy({ left: -step(), behavior: 'smooth' });
+  });
+  carousel.querySelector('.next').addEventListener('click', () => {
+    track.scrollBy({ left: step(), behavior: 'smooth' });
+  });
+</script>
+
     </header>
   </body>
 </html>
