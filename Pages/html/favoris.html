@@ -16,38 +16,97 @@
   <main>
     <ul class="liste-favoris">
       <li class="livre">
-        <div>
-          <h2>Livre </h2>
-          <img src="../../Images/fleurs_Bottom_Left.png" alt="Flower Icon" class="Flower-icon-Bottom-Left" />
-          <p class="auteur">Auteur et genre</p>
+        <div class="fiche">
+            <img src="../../Images/livre1.png" alt="exemple" class="livre-img" />
+            
+            <div>
+            <h2>Titre du livre</h2>
+            <p class="auteur">Auteur et genre</p>
+            </div>
         </div>
         <div class="infos">
-          <span class="prix">Prix</span>
-          <a href="#" class="btn">Réserver</a>
+            <span class="prix">Prix</span>
+            <a href="#" class="btn">Réserver</a>
         </div>
-      </li>
+        <button type="button" class="coeur-btn" aria-label="Ajouter aux favoris">
+            <img src="../../Images/coeur.png" alt="" class="livre-coeur" />
+        </button>
+        <script>
+            document.querySelectorAll(".coeur-btn").forEach((bouton) => {
+                const icone = bouton.querySelector(".livre-coeur");
+                let estVide = false;
+
+                bouton.addEventListener("click", () => {
+                estVide = !estVide;
+                icone.src = estVide
+                    ? "../../Images/coeur_vide.png"
+                    : "../../Images/coeur.png";
+                });
+            });
+        </script>
+    </li>
 
       <li class="livre">
-        <div>
-          <h2>Livre </h2>
-          <p class="auteur">Auteur et genre</p>
+        <div class="fiche">
+            <img src="../../Images/livre2.png" alt="exemple" class="livre-img" />
+            
+            <div>
+            <h2>Titre du livre</h2>
+            <p class="auteur">Auteur et genre</p>
+            </div>
         </div>
         <div class="infos">
-          <span class="prix">Prix</span>
-          <a href="#" class="btn">Réserver</a>
+            <span class="prix">Prix</span>
+            <a href="#" class="btn">Réserver</a>
         </div>
-      </li>
+        <button type="button" class="coeur-btn" aria-label="Ajouter aux favoris">
+            <img src="../../Images/coeur.png" alt="" class="livre-coeur" />
+        </button>
+        <script>
+            document.querySelectorAll(".coeur-btn").forEach((bouton) => {
+                const icone = bouton.querySelector(".livre-coeur");
+                let estVide = false;
+
+                bouton.addEventListener("click", () => {
+                estVide = !estVide;
+                icone.src = estVide
+                    ? "../../Images/coeur_vide.png"
+                    : "../../Images/coeur.png";
+                });
+            });
+        </script>
+    </li>
 
       <li class="livre">
-        <div>
-          <h2>Livre </h2>
-          <p class="auteur">Auteur et genre</p>
+        <div class="fiche">
+            <img src="../../Images/livre3.png" alt="exemple" class="livre-img" />
+            
+            <div>
+            <h2>Titre du livre</h2>
+            <p class="auteur">Auteur et genre</p>
+            </div>
         </div>
         <div class="infos">
-          <span class="prix">Prix</span>
-          <a href="#" class="btn">Réserver</a>
+            <span class="prix">Prix</span>
+            <a href="#" class="btn">Réserver</a>
         </div>
-      </li>
+        <button type="button" class="coeur-btn" aria-label="Ajouter aux favoris">
+            <img src="../../Images/coeur.png" alt="" class="livre-coeur" />
+        </button>
+        <script>
+            document.querySelectorAll(".coeur-btn").forEach((bouton) => {
+                const icone = bouton.querySelector(".livre-coeur");
+                let estVide = false;
+
+                bouton.addEventListener("click", () => {
+                estVide = !estVide;
+                icone.src = estVide
+                    ? "../../Images/coeur_vide.png"
+                    : "../../Images/coeur.png";
+                });
+            });
+        </script>
+    </li>
 
       
     </ul>
