@@ -1,3 +1,8 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
 header, nav{
     background-color: #133F35;
     height: 100px;
@@ -8,4 +13,19 @@ header, nav{
 
 div.connection{
     display: flex;
+}
+
+.search-bar form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.search-bar input {
+    padding: 12px;
+    margin: 12px;
+    border: 1px solid #ffffff;
+    border-radius: 20px;
+    font-size: 16px;
+    background-color: #ffffff;
 }
