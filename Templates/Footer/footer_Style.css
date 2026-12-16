@@ -3,15 +3,15 @@ body {
 }
 
 footer {
-    background-color: #213B33;
+    background-color: #123D34;
     font-family: "Inter", sans-serif;
     color: #FFFFFF;
-    padding: 60px 40px 30px;
+    padding: 35px 40px 15px;
 }
 
 footer a {
     color: #E9C25E;
-    font-size: 1.4rem;
+    font-size: 1.1rem;
 }
 
 footer a:hover {
@@ -20,7 +20,7 @@ footer a:hover {
 
 footer p {
     margin: 0;
-    font-size: 1.4rem;
+    font-size: 1.1rem;
     color: #FFFFFF;
 }
 
@@ -40,13 +40,13 @@ footer p {
 }
 
 .footer-logo img {
-    height: 110px;
-    margin-bottom: 50px;
+    height: 60px;
+    margin-bottom: 25px;
 }
 
 .footer-logo a,
 .footer-logo p {
-    margin-left: 55px;
+    margin-left: 40px;
 }
 
 .footer-links {
@@ -54,10 +54,10 @@ footer p {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    gap: 40px;
-    padding: 20px 40px;
+    gap: 15px;
+    padding: 10px 30px;
     border-left: 2px solid #FFFFFF;
-    max-height: 200px;
+    max-height: 100px;
 }
 
 .ReseauxSociaux {
@@ -68,7 +68,7 @@ footer p {
 }
 
 .ReseauxSociaux img {
-    height: 26px;
+    height: 22px;
     display: block;
 }
 
@@ -83,17 +83,17 @@ footer p {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 50px;
-    margin: 60px 0 50px;
+    gap: 40px;
+    margin: 35px 0 25px;
 }
 
 .copyright {
     text-align: center;
-    font-size: 1.3rem;
-    margin-bottom: 25px;
+    font-size: 1rem;
+    margin-bottom: 10px;
 }
 
 .social-icon {
-    height: 26px;
+    height: 22px;
     display: block;
 }
