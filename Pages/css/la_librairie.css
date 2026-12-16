@@ -71,11 +71,44 @@ div.header-content {
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: clamp(24px, 4vw, 64px);
   margin-top: 20px;
 }
 .text-images-2 {
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: clamp(24px, 4vw, 64px);
   margin-top: 20px;
+}
+
+.text-images p,
+.text-images-2 p {
+  max-width: 620px;
+  margin: 0;
+  font-size: clamp(2.7rem, 4vw, 4rem);
+  line-height: 1.35;
+  text-align: left;
+}
+
+@media (max-width: 900px) {
+  h1 {
+    font-size: clamp(3.5rem, 14vw, 7rem);
+  }
+
+  .text-images,
+  .text-images-2 {
+    flex-direction: column;
+  }
+
+  .text-images p,
+  .text-images-2 p {
+    max-width: 90%;
+  }
+
+  .librairie-image,
+  .librairie-image-intérieure,
+  .librairie-image-intérieure-n°2 {
+    width: 70%;
+  }
 }
