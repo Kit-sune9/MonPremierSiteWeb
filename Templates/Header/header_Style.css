@@ -1,198 +1,286 @@
+/* ===== Header Book Lovers ===== */
+
 body {
     margin: 0;
-    padding: 0;
 }
 
 .site-header {
-    width: 100%;
-    background-color: #133f35;
-    font-family: "Inter", sans-serif;
-}
-
-.site-header .header-top {
-    box-sizing: border-box;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(220px, 320px) minmax(0, 1fr);
-    align-items: center;
-    gap: 16px;
-    min-height: 100px;
-    padding: 0 16px;
-}
-
-.site-header .logo {
-    min-width: 0;
-}
-
-.site-header .logo img {
-    display: block;
-    width: min(32vw, 350px);
-    max-width: 100%;
-    height: auto;
-}
-
-.site-header .search-bar {
-    justify-self: center;
-    width: 100%;
-    max-width: 320px;
-}
-
-.site-header .search-bar form {
     position: relative;
-    display: flex;
-    align-items: center;
+    z-index: 100;
+    background-color: #213B33;
+    font-family: "Inter", sans-serif;
+    color: #FFFFFF;
 }
 
-.site-header .search-bar input {
+.site-header *,
+.site-header *::before,
+.site-header *::after {
     box-sizing: border-box;
-    width: 100%;
-    margin: 0;
-    padding: 12px 12px 12px 42px;
-    border: 1px solid #fff;
-    border-radius: 20px;
-    background-color: #fff;
-    font-size: 16px;
 }
 
-.site-header .search-bar button {
-    position: absolute;
-    top: 50%;
-    left: 12px;
-    z-index: 1;
+.site-header a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.site-header a:hover {
+    opacity: 0.75;
+}
+
+/* --- Barre principale --- */
+.header-bar {
     display: flex;
     align-items: center;
-    padding: 0;
-    border: 0;
-    background: transparent;
-    transform: translateY(-50%);
+    gap: 40px;
+    min-height: 90px;
+    padding: 10px 30px;
+}
+
+/* --- Bouton burger (3 traits) --- */
+.burger {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-shrink: 0;
+    width: 34px;
+    height: 24px;
     cursor: pointer;
 }
 
-.site-header .search-bar button img,
-.site-header .connection img,
-.site-header .favori img,
-.site-header .panier img {
+.burger span {
     display: block;
+    height: 2px;
+    border-radius: 2px;
+    background-color: #FFFFFF;
 }
 
-.site-header .header-actions {
+/* --- Logo --- */
+.site-header .logo img {
+    display: block;
+    height: 60px;
+    width: auto;
+}
+
+/* --- Barre de recherche --- */
+.site-header .search-bar {
     display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
     align-items: center;
-    justify-self: end;
-    gap: 16px;
+    gap: 10px;
+    flex: 0 1 300px;
+    max-width: 300px;
+    margin: 0 0 0 auto;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 30px;
+    background-color: #FFFFFF;
 }
 
-.site-header .connection,
-.site-header .favori,
-.site-header .panier {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    color: #fff;
+.site-header .search-bar img {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
 }
 
-.site-header .connection p,
-.site-header .favori p,
-.site-header .panier p {
+.site-header .search-bar input {
+    width: 100%;
     margin: 0;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    outline: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: 1rem;
+    color: #000000;
 }
 
-.site-header .favori .coeur-btn {
+/* --- Actions à droite --- */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 0.9rem;
+}
+
+.site-header .favori {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.favori-rond {
     display: flex;
     align-items: center;
     justify-content: center;
     width: 36px;
     height: 36px;
-    border: 0;
     border-radius: 50%;
-    background-color: #e9c25e;
-    cursor: pointer;
+    background-color: #FFFFFF;
 }
 
-.site-header .favori .coeur-btn img {
+.favori-rond img {
+    width: 20px;
+    height: 20px;
+}
+
+.reseaux {
+    display: flex;
+    gap: 10px;
+}
+
+.reseaux img {
+    display: block;
     width: 22px;
     height: 22px;
+    filter: brightness(0) invert(1); /* icônes en blanc */
 }
 
-.site-header .favori .coeur-btn:hover {
-    background-color: #f3d37b;
+.separateur {
+    width: 1px;
+    height: 35px;
+    background-color: #FFFFFF;
 }
 
-.site-header .favori .coeur-btn:focus-visible {
-    outline: 2px solid #fff;
-    outline-offset: 2px;
-}
-
-.site-header .menu {
-    box-sizing: border-box;
+.site-header .panier {
     display: flex;
-    justify-content: center;
-    width: 100%;
-    padding: 10px 16px;
-}
-
-.site-header .menu ul {
-    display: flex;
+    flex-direction: column;
     align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 12px 20px;
-    margin: 0;
+    gap: 4px;
+    font-size: 0.75rem;
+}
+
+.site-header .panier img {
+    width: 34px;
+    height: 34px;
+}
+
+/* --- Menu burger --- */
+.menu-toggle {
+    /* caché mais toujours utilisable au clavier */
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.menu-toggle:focus-visible + .header-bar .burger {
+    outline: 2px solid #FFFFFF;
+    outline-offset: 6px;
+}
+
+.menu-burger {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 102;
+    width: 280px;
+    max-width: 85vw;
+    padding: 30px 30px 40px;
+    background-color: #213B33;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+}
+
+.menu-burger ul {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: 40px 0 0;
     padding: 0;
     list-style: none;
 }
 
-.site-header .menu a {
-    color: #fff;
-    text-decoration: none;
+.menu-burger a {
+    font-size: 1.1rem;
 }
 
+/* Croix de fermeture */
+.fermer {
+    position: relative;
+    display: block;
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+}
+
+.fermer::before,
+.fermer::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #FFFFFF;
+}
+
+.fermer::before {
+    transform: rotate(45deg);
+}
+
+.fermer::after {
+    transform: rotate(-45deg);
+}
+
+/* Fond sombre derrière le menu */
+.menu-fond {
+    position: fixed;
+    inset: 0;
+    z-index: 101;
+    background-color: rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s;
+}
+
+/* Menu ouvert */
+.menu-toggle:checked ~ .menu-burger {
+    transform: translateX(0);
+}
+
+.menu-toggle:checked ~ .menu-fond {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* --- Responsive --- */
 @media (max-width: 1100px) {
-    .site-header .header-top {
-        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-        padding: 12px 16px;
+    .header-bar {
+        gap: 25px;
     }
 
-    .site-header .logo {
-        grid-column: 1;
-        grid-row: 1;
-    }
-
-    .site-header .header-actions {
-        grid-column: 2;
-        grid-row: 1;
-        flex-wrap: wrap;
-        justify-content: flex-end;
-        gap: 12px;
-    }
-
-    .site-header .search-bar {
-        grid-column: 1 / -1;
-        grid-row: 2;
-        justify-self: center;
-        max-width: 360px;
+    .connexion,
+    .separateur,
+    .reseaux {
+        display: none;
     }
 }
 
-@media (max-width: 650px) {
-    .site-header .header-top {
-        grid-template-columns: 1fr;
-        justify-items: center;
-        gap: 14px;
-    }
-
-    .site-header .logo,
-    .site-header .search-bar,
-    .site-header .header-actions {
-        grid-column: 1;
-        justify-self: center;
+@media (max-width: 800px) {
+    .header-bar {
+        flex-wrap: wrap;
+        gap: 15px 20px;
+        padding: 15px 20px;
     }
 
     .site-header .logo img {
-        width: min(70vw, 300px);
+        height: 40px;
     }
 
-    .site-header .header-actions {
-        grid-row: auto;
-        justify-content: center;
+    .header-actions {
+        margin-left: auto;
+    }
+
+    .site-header .favori {
+        font-size: 0;  /* garde l'icône, cache le texte */
+    }
+
+    .site-header .search-bar {
+        order: 1;
+        flex: 1 1 100%;
+        max-width: none;
+        margin: 0;
     }
 }
