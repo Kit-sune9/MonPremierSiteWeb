@@ -1,0 +1,78 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #E3D0C2;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-top: 20px;
+    margin-left: 50px;
+}
+
+.categorie {
+    flex: 1;
+    margin: 20px 0px;
+}
+
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 0px;
+    background-color: #E1C4AF;
+}
+
+.banner p {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 0;
+    margin-left: 50px;
+}
+
+.categorie-content {
+    display: flex;
+    justify-content: left;
+    margin-top: 20px;
+}
+
+.container {
+    display: flex;
+    /* flex-wrap: nowrap;
+    justify-content: left; */
+    gap: 10px;
+    margin: 0px;
+    margin-left: 50px;
+}
+
+.categorie-item {
+    text-align: left;
+    ;
+}
+
+.Book-image {
+    height: 200px;
+    width: 140px;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.categorie-item p {
+    width: 140px;
+    max-height: 40px;
+    margin: 5px;
+
+}
+
+.title {   
+    overflow: hidden;
+    font-weight: bold;
+}
+
+.categorie-content .Arrow {
+    margin-left: auto;
+    align-self:flex-end;
+    margin-right: 50px;
+}
