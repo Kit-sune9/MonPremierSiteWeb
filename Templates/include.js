@@ -1,11 +1,10 @@
 
 (() => {
     const script = document.currentScript;
-    const part = script.dataset.part; // "header" ou "footer"
-    const dossier = part.charAt(0).toUpperCase() + part.slice(1); // "Header" ou "Footer"
-    const racine = new URL("../", script.src); // dossier racine du site
+    const part = script.dataset.part;
+    const dossier = part.charAt(0).toUpperCase() + part.slice(1); 
+    const racine = new URL("../", script.src); 
     const base = new URL(`Templates/${dossier}/`, racine);
-
     
     const css = document.createElement("link");
     css.rel = "stylesheet";
@@ -19,7 +18,6 @@
             const modele = document.createElement("template");
             modele.innerHTML = html;
 
-            // Chemins écrits depuis la racine du site -> chemins complets
             modele.content.querySelectorAll("[src], [href]").forEach((el) => {
                 for (const attr of ["src", "href"]) {
                     const valeur = el.getAttribute(attr);

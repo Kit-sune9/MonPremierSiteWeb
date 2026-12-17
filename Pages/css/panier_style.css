@@ -106,29 +106,44 @@ main {
   background-color: #1e6353;
 }
 
-/* zone entre le header et le footer */
+.page-title, main {
+  position: relative;
+  z-index: 1;
+}
+
 .zone-fleurs {
   position: relative;
   overflow: hidden;
-  min-height: calc(100vh - 92px); /* 92px = hauteur du header */
+  min-height: calc(100vh - 92px);
 }
 
-.page-title, main {
-  position: relative;
-  z-index: 1; /* le contenu passe devant les fleurs */
-}
-
-.fleur {
+.Flower-icon-Bottom-Left,
+.Flower-icon-Bottom-Right,
+.Flower-icon_Top-Left,
+.Flower-icon_Top-Right {
   position: absolute;
   width: 150px;
-  z-index: 0;
-  pointer-events: none;
 }
 
-.fleur-haut-gauche { top: 0; left: 0; }
-.fleur-haut-droite { top: 0; right: 0; }
-.fleur-bas-gauche  { bottom: 0; left: 0; }
-.fleur-bas-droite  { bottom: 0; right: 0; }
+.Flower-icon_Top-Left {
+  top: -2px;
+  left: 0;
+}
+
+.Flower-icon_Top-Right {
+  top: 0;
+  right: 0;
+}
+
+.Flower-icon-Bottom-Left {
+  bottom: 0;
+  left: 0;
+}
+
+.Flower-icon-Bottom-Right {
+  bottom: 0;
+  right: 0;
+}
 
 @media (max-width: 500px) {
   .livre {
@@ -136,7 +151,10 @@ main {
     align-items: flex-start;
   }
 
-  .fleur {
+  .Flower-icon-Bottom-Left,
+  .Flower-icon-Bottom-Right,
+  .Flower-icon_Top-Left,
+  .Flower-icon_Top-Right {
     width: 80px;
   }
 }
