@@ -1,1 +1,26 @@
-body{background-color:antiquewhite;}
+body{
+    background-color:#E3D0C2;
+}
+
+hr{
+    border: 0.5px solid #000000;
+    margin: 20px 20px;
+}
+
+.evenement img {
+    display: flex;
+    align-items: right;
+    width: 500px;
+    height: 400px;
+}
+
+.evenement{
+    flex: 1;
+}
+
+h2{
+    font-size: 40px;
+    font-weight: bold;
+    margin: 20px;
+    text-align: left;
+}
