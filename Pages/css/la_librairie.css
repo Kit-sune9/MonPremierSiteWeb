@@ -1,61 +1,105 @@
 body {
-    font-family: inter, sans-serif;
-    margin: 0;
-    padding: 0;
-    background-color: #123D34;
-    text-align: center;
+  font-family: inter, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #133f35;
+  color: #fff;
+  text-align: center;
 }
 
 h1 {
-    font-size: 8em;
-    text-align: center;
-    color: #f1dbce;
+  font-size: 2.5em;
+  text-align: center;
+}
+div.header-content {
+  text-align: center;
+  margin-top: 20px;
+  position: relative;
 }
 
-div.header-content {
-    text-align: center;
-    margin-top: 20px;
-    position: relative;
-} 
-p {
-    text-align: left;
-    color: #f1dbce;
-    margin-top: 20px;
+.librairie-fleur-haut-gauche,
+.librairie-fleur-haut-droite,
+.librairie-fleur-bas-gauche,
+.librairie-fleur-bas-droite {
+  width: 30px;
 }
 
 .librairie-fleur-haut-gauche,
 .librairie-fleur-haut-droite {
-    position: absolute;
-    top: 0px;
-    width: 150px;
+  position: absolute;
+  top: 10px;
 }
 
 .librairie-fleur-haut-gauche {
-    left: 0;
+  left: 0;
 }
 
 .librairie-fleur-haut-droite {
-    right: 0;
-}   
-
-.librairie-image {
-    width: 350px;
-    align-self: center;
-}
-.librairie-image-intérieure {
-    width: 350px;
-    align-self: center;
+  right: 0;
 }
 
-.librairie-exterieur-image {
-    width: 350px;
-    align-self: center;
+.footer-content {
+  position: relative;
+  height: 30px;
+}
+
+.librairie-fleur-bas-gauche,
+.librairie-fleur-bas-droite {
+  position: absolute;
+  bottom: 0;
+}
+
+.librairie-fleur-bas-gauche {
+  left: 0;
+}
+
+.librairie-fleur-bas-droite {
+  right: 0;
+}
+
+.librairie-image,
+.librairie-image-intérieure,
+.librairie-image-intérieure-n°2 {
+  width: 25%;
+  width: 320px;
+    height: 180px;
+  align-self: center;
 }
 
 .text-images {
-    display: flex;
-    align-items: top;
-    justify-content: center;
-    margin: 20px;
-    gap: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 8px auto 0;
 }
+.text-images-2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 8px auto 0;
+}
+
+.text-images p,
+.text-images-2 p {
+  width: 50px;
+  margin: 0;
+  font-size: 1.25em;
+  text-align: left;
+}
+
+  .text-images,
+  .text-images-2 {
+    flex-direction: column;
+  }
+
+  .text-images p,
+  .text-images-2 p {
+    max-width: 90%;
+  }
+
+  .librairie-image,
+  .librairie-image-intérieure,
+  .librairie-image-intérieure-n°2 {
+    width: 70%;
+  }
+

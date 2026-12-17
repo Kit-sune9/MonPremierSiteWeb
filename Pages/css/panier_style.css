@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f1dbce;
+  color: #222;
+  line-height: 1.5;
+}
+
+.page-title, main {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+main {
+  padding-bottom: 6rem;
+}
+
+.page-title {
+  text-align: center;
+  padding-top: 1.5rem;
+  margin-bottom: 2.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #000;
+}
+
+.page-title h1 {
+  font-size: 2rem;
+  color: #000;
+}
+
+.liste-favoris {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.livre {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 1.2rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.livre h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.2rem;
+}
+
+.auteur {
+  font-family: Arial, sans-serif;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.fiche, .infos {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.infos, .total {
+  font-family: Arial, sans-serif;
+}
+
+.prix {
+  font-weight: bold;
+  font-size: 1.05rem;
+}
+
+.livre-img {
+  width: 70px;
+  height: auto;
+  border-radius: 4px;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  font-weight: bold;
+}
+
+.btn {
+  text-decoration: none;
+  background-color: #133F35;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.btn:hover {
+  background-color: #1e6353;
+}
+
+/* zone entre le header et le footer */
+.zone-fleurs {
+  position: relative;
+  overflow: hidden;
+  min-height: calc(100vh - 92px); /* 92px = hauteur du header */
+}
+
+.page-title, main {
+  position: relative;
+  z-index: 1; /* le contenu passe devant les fleurs */
+}
+
+.fleur {
+  position: absolute;
+  width: 150px;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.fleur-haut-gauche { top: 0; left: 0; }
+.fleur-haut-droite { top: 0; right: 0; }
+.fleur-bas-gauche  { bottom: 0; left: 0; }
+.fleur-bas-droite  { bottom: 0; right: 0; }
+
+@media (max-width: 500px) {
+  .livre {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .fleur {
+    width: 80px;
+  }
+}

@@ -7,7 +7,7 @@ body {
 .site-header {
     position: relative;
     z-index: 100;
-    background-color: #213B33;
+    background-color: #133F35;
     font-family: "Inter", sans-serif;
     color: #FFFFFF;
 }
@@ -27,16 +27,22 @@ body {
     opacity: 0.75;
 }
 
-/* --- Barre principale --- */
 .header-bar {
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 300px 1fr; /* côtés égaux = recherche centrée */
     align-items: center;
     gap: 40px;
     min-height: 90px;
     padding: 10px 30px;
 }
 
-/* --- Bouton burger (3 traits) --- */
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+
 .burger {
     display: flex;
     flex-direction: column;
@@ -61,17 +67,13 @@ body {
     width: auto;
 }
 
-/* --- Barre de recherche --- */
 .site-header .search-bar {
     display: flex;
-    flex-direction: row;
-    justify-content: flex-start;
     align-items: center;
     gap: 10px;
-    flex: 0 1 300px;
-    max-width: 300px;
-    margin: 0 0 0 auto;
-    padding: 10px 18px;
+    width: 100%;
+    margin: 0;
+    padding: 12px 18px;
     border: none;
     border-radius: 30px;
     background-color: #FFFFFF;
@@ -101,6 +103,7 @@ body {
 .header-actions {
     display: flex;
     align-items: center;
+    justify-self: end;
     gap: 25px;
     font-size: 0.9rem;
 }
@@ -115,15 +118,15 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 36px;
-    height: 36px;
+    width: 20px;
+    height: 20px;
     border-radius: 50%;
     background-color: #FFFFFF;
 }
 
 .favori-rond img {
-    width: 20px;
-    height: 20px;
+    width: 11px;
+    height: 11px;
 }
 
 .reseaux {
@@ -196,6 +199,11 @@ body {
     font-size: 1.1rem;
 }
 
+/* "Se connecter" du menu : visible seulement sur petit écran */
+.menu-burger .connexion-menu {
+    display: none;
+}
+
 /* Croix de fermeture */
 .fermer {
     position: relative;
@@ -246,21 +254,37 @@ body {
 }
 
 /* --- Responsive --- */
-@media (max-width: 1100px) {
+@media (max-width: 1350px) {
     .header-bar {
+        grid-template-columns: 1fr 200px 1fr;
         gap: 25px;
     }
 
+    .header-left {
+        gap: 25px;
+    }
+
+    .header-actions {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 1100px) {
     .connexion,
     .separateur,
     .reseaux {
         display: none;
     }
+
+    .menu-burger .connexion-menu {
+        display: list-item;
+    }
 }
 
 @media (max-width: 800px) {
     .header-bar {
-        flex-wrap: wrap;
+        grid-template-columns: auto auto;
+        justify-content: space-between;
         gap: 15px 20px;
         padding: 15px 20px;
     }
@@ -269,18 +293,12 @@ body {
         height: 40px;
     }
 
-    .header-actions {
-        margin-left: auto;
-    }
-
     .site-header .favori {
-        font-size: 0;  /* garde l'icône, cache le texte */
+        font-size: 0; /* garde l'icône, cache le texte */
     }
 
     .site-header .search-bar {
+        grid-column: 1 / -1; /* toute la largeur, sur la 2e ligne */
         order: 1;
-        flex: 1 1 100%;
-        max-width: none;
-        margin: 0;
     }
 }
