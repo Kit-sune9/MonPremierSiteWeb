@@ -1,24 +1,82 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="../css/panier.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon Panier</title>
+  <link href="../css/favoris_style.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
-    <script src="../../Templates/include.js" data-part="header"></script>
-    <h1>Mon Panier</h1>
+  <script src="../../Templates/include.js" data-part="header"></script>
 
-    <section class="panier">
-        <div class="panier-content">
-            <div class = panier_content>
-                <div class = livre1>
-                    <h3> Livre 1</h3>
-                    <img src = "../../Images/livre1.png" alt="Livre 1" class="panier-image">
-                    <p>Prix : 15€</p>
-                </div>
+  <header class="page-title">
+    <h1>Mon Panier</h1>
+  </header>
+
+  <main>
+    <ul class="liste-favoris">
+      <li class="livre">
+        <div class="fiche">
+            <img src="../../Images/livre1.png" alt="exemple" class="livre-img" />
+            
+            <div>
+            <h2>La mémoire des os. Vol. 1. Le Dragon et l'Oiseau</h2>
+            <p class="auteur">Margot Looten</p>
             </div>
         </div>
+        <div class="infos">
+            <span class="prix">20.00€</span>
+            <a href="#" class="btn">Retirer</a>
+        </div>
+        
+        </script>
+    </li>
+
+      <li class="livre">
+        <div class="fiche">
+            <img src="../../Images/livre2.png" alt="exemple" class="livre-img" />
+            
+            <div>
+            <h2>Wildrose</h2>
+            <p class="auteur">Émilie Parizot</p>
+            </div>
+        </div>
+        <div class="infos">
+            <span class="prix">17.50€</span>
+            <a href="#" class="btn">Retirer</a>
+        </div>
+        
+        </script>
+    </li>
+
+      <li class="livre">
+        <div class="fiche">
+            <img src="../../Images/livre3.png" alt="exemple" class="livre-img" />
+            
+            <div>
+            <h2>The Will of the Many</h2>
+            <p class="auteur">James Isilington</p>
+            </div>
+        </div>
+        <div class="infos">
+            <span class="prix">26.50€</span>
+            <a href="#" class="btn">Retirer</a>
+        </div>
+        
+    </li>
+
+    <p>Total : 64€</p>
+    <a href="#" class="btn">Passer au paiement</a>
+      <img src="../../Images/fleurs_Bottom_Left.png" alt="Flower Icon" class="Flower-icon-Bottom-Left" />
+    <img src="../../Images/fleurs_Bottom_Right.png" alt="Flower Icon" class="Flower-icon-Bottom-Right" />
+    <img src="../../Images/fleurs_Top_Left.png" alt="Flower Icon" class="Flower-icon_Top-Left" />
+    <img src="../../Images/fleurs_Top_Right.png" alt="Flower Icon" class="Flower-icon_Top-Right" />
+    </ul>
+  </main>
+
+  <script src="../../Templates/include.js" data-part="footer"></script>
+
 </body>
 </html>
+
+

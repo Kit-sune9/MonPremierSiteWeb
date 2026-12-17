@@ -18,7 +18,7 @@ body {
 }
 
 main {
-  padding-bottom: 3rem;
+  padding-bottom: 10rem;
 }
 
 .page-title {
@@ -80,7 +80,7 @@ main {
     display: block;
 }
 .livre h2 {
-  font-size: 1.2rem;
+  font-size: 1rem;
   margin-bottom: 0.2rem;
 }
 
@@ -99,7 +99,7 @@ main {
 
 .prix {
   font-weight: bold;
-  font-size: 1.05rem;
+  font-size: 1rem;
 }
 .livre-img {
   width: 70px;
