@@ -212,3 +212,8 @@ nav a:hover { text-decoration: underline; }
 }
 
 .ouvert .voir-plus svg { transform: rotate(180deg); }
+
+.categorie{
+    background-color: #133F35;
+    margin : 0px;
+}
