@@ -27,7 +27,6 @@ body {
     opacity: 0.75;
 }
 
-/* --- Barre principale --- */
 .header-bar {
     display: grid;
     grid-template-columns: 1fr 300px 1fr; /* côtés égaux = recherche centrée */
@@ -43,7 +42,7 @@ body {
     gap: 40px;
 }
 
-/* --- Bouton burger (3 traits) --- */
+
 .burger {
     display: flex;
     flex-direction: column;
@@ -68,7 +67,6 @@ body {
     width: auto;
 }
 
-/* --- Barre de recherche --- */
 .site-header .search-bar {
     display: flex;
     align-items: center;
