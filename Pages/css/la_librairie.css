@@ -8,7 +8,7 @@ body {
 }
 
 h1 {
-  font-size: 8em;
+  font-size: 2.5em;
   text-align: center;
 }
 div.header-content {
@@ -21,8 +21,7 @@ div.header-content {
 .librairie-fleur-haut-droite,
 .librairie-fleur-bas-gauche,
 .librairie-fleur-bas-droite {
-  width: calc(clamp(98px, 57vw, 140px) + 10px);
-  height: auto;
+  width: 30px;
 }
 
 .librairie-fleur-haut-gauche,
@@ -41,7 +40,7 @@ div.header-content {
 
 .footer-content {
   position: relative;
-  height: clamp(48px, 7vw, 90px);
+  height: 30px;
 }
 
 .librairie-fleur-bas-gauche,
@@ -62,8 +61,8 @@ div.header-content {
 .librairie-image-intérieure,
 .librairie-image-intérieure-n°2 {
   width: 25%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
+  width: 320px;
+    height: 180px;
   align-self: center;
 }
 
@@ -71,30 +70,22 @@ div.header-content {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: clamp(12px, 2vw, 24px);
   margin: 8px auto 0;
 }
 .text-images-2 {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: clamp(12px, 2vw, 24px);
   margin: 8px auto 0;
 }
 
 .text-images p,
 .text-images-2 p {
-  max-width: 520px;
+  width: 50px;
   margin: 0;
-  font-size: clamp(0.875rem, 1vw, 1rem);
-  line-height: 1.45;
+  font-size: 1.25em;
   text-align: left;
 }
-
-@media (max-width: 900px) {
-  h1 {
-    font-size: clamp(3.5rem, 14vw, 7rem);
-  }
 
   .text-images,
   .text-images-2 {
@@ -111,4 +102,4 @@ div.header-content {
   .librairie-image-intérieure-n°2 {
     width: 70%;
   }
-}
+
