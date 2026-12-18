@@ -35,6 +35,7 @@ h1 {
     display: flex;
     justify-content: left;
     margin-top: 20px;
+    position: relative; /* repère pour la flèche */
 }
 
 .container {
@@ -48,7 +49,6 @@ h1 {
 
 .categorie-item {
     text-align: left;
-    ;
 }
 
 .Book-image {
@@ -72,7 +72,18 @@ h1 {
 }
 
 .categorie-content .Arrow {
-    margin-left: auto;
-    align-self:flex-end;
-    margin-right: 50px;
+    position: absolute;
+    right: 0px;
+    top: 100px;
+    z-index: 10;
+}
+
+.categorie a {
+    text-decoration: none;
+    color: #000000;
+}
+
+.categorie a :hover {
+    text-decoration: underline;
+    color: #000000;
 }
