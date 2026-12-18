@@ -1,0 +1,106 @@
+body {
+  background-color: #133f35;
+}
+
+.titre {
+  text-align: center;
+  background-color: #b48e56;
+  font-size: 25px;
+  color: white;
+  letter-spacing: 3px;
+}
+
+.devant_librairie {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 20px;
+  padding: 10px 200px;
+}
+
+p {
+  font-size: 25px;
+  color: #b48e56;
+}
+
+.librairie_intérieur {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 20px;
+  padding: 10px 200px;
+}
+
+.librairie_intérieur2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 20px;
+  padding: 10px 200px;
+}
+
+.flowers {
+  position: relative;
+  overflow: hidden;
+}
+
+.Flower-icon-Bottom-Left,
+.Flower-icon-Bottom-Right,
+.Flower-icon_Top-Left,
+.Flower-icon_Top-Right {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+}
+
+.Flower-icon_Top-Left {
+  top: -2px;
+  left: 0;
+}
+
+.Flower-icon_Top-Right {
+  top: 0;
+  right: 0;
+}
+
+.Flower-icon-Bottom-Left {
+  bottom: 0;
+  left: 0;
+}
+
+.Flower-icon-Bottom-Right {
+  bottom: 0;
+  right: 0;
+}
+
+h1 {
+  margin: 0px;
+}
+
+.newsletter-content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 5vh;
+  background-color: #ad9046;
+}
+
+.newsletter-content p {
+  font-size: 1rem;
+  margin: 0 10px;
+  color: #ffffff;
+  font-weight: Bold;
+  text-align: center;
+}
+
+.newsletter-content img {
+  height: 1.9rem;
+  margin-right: 10px;
+}
+
+.newsletter-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: Bold;
+}
