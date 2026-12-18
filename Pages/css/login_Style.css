@@ -12,7 +12,7 @@ body {
   font-family: "Inter", sans-serif;
 }
 
-form {
+section form {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -21,13 +21,13 @@ form {
   padding: 20px;
 }
 
-form label {
+section form label {
   margin-bottom: 15px;
   color: #000;
   font-weight: bold;
 }
 
-form input {
+section form input {
   margin-bottom: 50px;
   padding: 10px;
   border: 1px solid #7f7f7f;
@@ -40,18 +40,18 @@ form input {
   margin-bottom: 20px;
 }
 
-form a,
-form button {
+section form a,
+section form button {
   align-self: center;
 }
 
-form a {
+section form a {
   margin: 10px;
   color: #000;
   font-weight: normal;
 }
 
-form button {
+section form button {
   margin: 20px;
   background-color: #37634c;
   color: #fff;

@@ -1,217 +1,231 @@
 <!doctype html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet" />
-    <link href="style.css" rel="stylesheet" type="text/css" />
-    <title>Book Lovers WEB</title>
-  </head>
-  <body>
-    <script src="Templates/include.js" data-part="header"></script>
 
-    <header>
-      <br>
-      <br>
-      <div class="carousel" aria-label="Galerie d'images">
-        <div class="carousel-track">
-          <img src="Images/slide1.jpg" alt="Description 1" />
-          <img src="Images/slide2.webp" alt="Description 2" />
-          <img src="Images/slide3.webp" alt="Description 3" />
-          <img src="Images/slide4.webp" alt="Description 4" />
-          <img src="Images/slide5.webp" alt="Description 5" />
-        </div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="style.css" rel="stylesheet" type="text/css" />
+  <title>Book Lovers WEB</title>
+</head>
 
-        <div class="carousel-controls">
-          <button class="prev" type="button" aria-label="Image précédente">
-            <svg viewBox="0 0 12 22"><path d="M11 1 1 11l10 10" /></svg>
-          </button>
-          <div class="carousel-dots"></div>
-          <button class="next" type="button" aria-label="Image suivante">
-            <svg viewBox="0 0 12 22"><path d="m1 1 10 10L1 21" /></svg>
-          </button>
-        </div>
+<body>
+  <script src="Templates/include.js" data-part="header"></script>
+
+  <header>
+    <br>
+    <br>
+    <div class="carousel" aria-label="Galerie d'images">
+      <div class="carousel-track">
+        <img src="Images/slide1.jpg" alt="Description 1" />
+        <img src="Images/slide2.webp" alt="Description 2" />
+        <img src="Images/slide3.webp" alt="Description 3" />
+        <img src="Images/slide4.webp" alt="Description 4" />
+        <img src="Images/slide5.webp" alt="Description 5" />
       </div>
-    </header>
 
-    <main>
-      <section class="top_du_moment">
-        <h2><span class="etoile" aria-hidden="true">★</span> NOTRE TOP DU MOMENT <span class="etoile" aria-hidden="true">★</span></h2>
-
-        
-        <div class="livres" id="livres">
-          <article class="livre">
-            <div class="couverture">
-              <img src="Images/livre1.png" alt="Couverture de The Will of the Many" />
-              <button class="coeur-btn" type="button" aria-label="Favori">
-                <img class="livre-coeur" src="Images/coeur.png" alt="" />
-              </button>
-            </div>
-            <h3>The Will of the Many</h3>
-            <p class="auteur">James Islington</p>
-            <p class="prix">26,50 €</p>
-          </article>
-
-          <article class="livre">
-            <div class="couverture">
-              <img src="Images/livre2.png" alt="Couverture de Wildrose" />
-              <button class="coeur-btn" type="button" aria-label="Favori">
-                <img class="livre-coeur" src="Images/coeur_vide.png" alt="" />
-              </button>
-            </div>
-            <h3>Wildrose</h3>
-            <p class="auteur">Émilie Parizot</p>
-            <p class="prix">17,50 €</p>
-          </article>
-
-          <article class="livre">
-            <div class="couverture">
-              <img src="Images/livre3.png" alt="Couverture de La mémoire des os" />
-              <button class="coeur-btn" type="button" aria-label="Favori">
-                <img class="livre-coeur" src="Images/coeur_vide.png" alt="" />
-              </button>
-            </div>
-            <h3>La mémoire des os. Vol. 1. Le Dragon et l'Oiseau</h3>
-            <p class="auteur">Margot Looten</p>
-            <p class="prix">20,00 €</p>
-          </article>
-
-          <article class="livre">
-            <div class="couverture">
-              <img src="Images/livre4.png" alt="Couverture de A Nobody in Neverland" />
-              <button class="coeur-btn" type="button" aria-label="Favori">
-                <img class="livre-coeur" src="Images/coeur_vide.png" alt="" />
-              </button>
-            </div>
-            <h3>A Nobody in Neverland</h3>
-            <p class="auteur">Mathieu Guibé</p>
-            <p class="prix">26,50 €</p>
-          </article>
-
-          <article class="livre">
-            <div class="couverture">
-              <img src="Images/livre1.png" alt="Couverture de Alchemised" />
-              <button class="coeur-btn" type="button" aria-label="Favori">
-                <img class="livre-coeur" src="Images/coeur_vide.png" alt="" />
-              </button>
-            </div>
-            <h3>Alchemised</h3>
-            <p class="auteur">SenLinYu</p>
-            <p class="prix">17,50 €</p>
-          </article>
-
-          <article class="livre">
-            <div class="couverture">
-              <img src="Images/livre2.png" alt="Couverture de Pumpkin Spice Café" />
-              <button class="coeur-btn" type="button" aria-label="Favori">
-                <img class="livre-coeur" src="Images/coeur_vide.png" alt="" />
-              </button>
-            </div>
-            <h3>Pumpkin Spice Café</h3>
-            <p class="auteur">Laurie Gilmore</p>
-            <p class="prix">20,00 €</p>
-          </article>
-
-          <article class="livre">
-            <div class="couverture">
-              <img src="Images/livre3.png" alt="Couverture de The Will of the Many" />
-              <button class="coeur-btn" type="button" aria-label="Favori">
-                <img class="livre-coeur" src="Images/coeur.png" alt="" />
-              </button>
-            </div>
-            <h3>The Will of the Many</h3>
-            <p class="auteur">James Islington</p>
-            <p class="prix">26,50 €</p>
-          </article>
-
-          <article class="livre">
-            <div class="couverture">
-              <img src="Images/livre4.png" alt="Couverture de Wildrose" />
-              <button class="coeur-btn" type="button" aria-label="Favori">
-                <img class="livre-coeur" src="Images/coeur_vide.png" alt="" />
-              </button>
-            </div>
-            <h3>Wildrose</h3>
-            <p class="auteur">Émilie Parizot</p>
-            <p class="prix">17,50 €</p>
-          </article>
-        </div>
-
-        <button class="voir-plus" type="button" aria-expanded="false" aria-controls="livres">
-          <span>Voir plus</span>
-          <svg viewBox="0 0 30 12" aria-hidden="true"><path d="m1 1 14 10L29 1" /></svg>
+      <div class="carousel-controls">
+        <button class="prev" type="button" aria-label="Image précédente">
+          <svg viewBox="0 0 12 22">
+            <path d="M11 1 1 11l10 10" />
+          </svg>
         </button>
-      </section>
-    </main>
+        <div class="carousel-dots"></div>
+        <button class="next" type="button" aria-label="Image suivante">
+          <svg viewBox="0 0 12 22">
+            <path d="m1 1 10 10L1 21" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
 
-    <script>
-      const carousel = document.querySelector('.carousel');
-      const track = carousel.querySelector('.carousel-track');
-      const dotsBox = carousel.querySelector('.carousel-dots');
-      const count = track.children.length;
+  <main>
+    <section class="top_du_moment">
+      <h2><span class="etoile" aria-hidden="true">★</span> NOTRE TOP DU MOMENT <span class="etoile"
+          aria-hidden="true">★</span></h2>
 
-      const current = () => Math.round(track.scrollLeft / track.clientWidth);
-      const goTo = (i) =>
-        track.scrollTo({ left: ((i + count) % count) * track.clientWidth, behavior: 'smooth' });
 
-      // Un point par image
-      const dots = Array.from({ length: count }, (_, i) => {
-        const dot = document.createElement('button');
-        dot.type = 'button';
-        dot.className = 'dot';
-        dot.setAttribute('aria-label', `Image ${i + 1}`);
-        dot.addEventListener('click', () => goTo(i));
-        dotsBox.appendChild(dot);
-        return dot;
+      <div class="livres" id="livres">
+        <article class="livre">
+          <div class="couverture">
+            <img src="Images/livre1.png" alt="Couverture de The Will of the Many" />
+            <button class="coeur-btn" type="button" aria-label="Favori">
+              <img class="livre-coeur" src="Images/coeur.png" alt="" />
+            </button>
+          </div>
+          <h3>The Will of the Many</h3>
+          <p class="auteur">James Islington</p>
+          <p class="prix">26,50 €</p>
+        </article>
+
+        <article class="livre">
+          <div class="couverture">
+            <img src="Images/livre2.png" alt="Couverture de Wildrose" />
+            <button class="coeur-btn" type="button" aria-label="Favori">
+              <img class="livre-coeur" src="Images/coeur_vide.png" alt="" />
+            </button>
+          </div>
+          <h3>Wildrose</h3>
+          <p class="auteur">Émilie Parizot</p>
+          <p class="prix">17,50 €</p>
+        </article>
+
+        <article class="livre">
+          <div class="couverture">
+            <img src="Images/livre3.png" alt="Couverture de La mémoire des os" />
+            <button class="coeur-btn" type="button" aria-label="Favori">
+              <img class="livre-coeur" src="Images/coeur_vide.png" alt="" />
+            </button>
+          </div>
+          <h3>La mémoire des os. Vol. 1. Le Dragon et l'Oiseau</h3>
+          <p class="auteur">Margot Looten</p>
+          <p class="prix">20,00 €</p>
+        </article>
+
+        <article class="livre">
+          <div class="couverture">
+            <img src="Images/livre4.png" alt="Couverture de A Nobody in Neverland" />
+            <button class="coeur-btn" type="button" aria-label="Favori">
+              <img class="livre-coeur" src="Images/coeur_vide.png" alt="" />
+            </button>
+          </div>
+          <h3>A Nobody in Neverland</h3>
+          <p class="auteur">Mathieu Guibé</p>
+          <p class="prix">26,50 €</p>
+        </article>
+
+        <article class="livre">
+          <div class="couverture">
+            <img src="Images/livre1.png" alt="Couverture de Alchemised" />
+            <button class="coeur-btn" type="button" aria-label="Favori">
+              <img class="livre-coeur" src="Images/coeur_vide.png" alt="" />
+            </button>
+          </div>
+          <h3>Alchemised</h3>
+          <p class="auteur">SenLinYu</p>
+          <p class="prix">17,50 €</p>
+        </article>
+
+        <article class="livre">
+          <div class="couverture">
+            <img src="Images/livre2.png" alt="Couverture de Pumpkin Spice Café" />
+            <button class="coeur-btn" type="button" aria-label="Favori">
+              <img class="livre-coeur" src="Images/coeur_vide.png" alt="" />
+            </button>
+          </div>
+          <h3>Pumpkin Spice Café</h3>
+          <p class="auteur">Laurie Gilmore</p>
+          <p class="prix">20,00 €</p>
+        </article>
+
+        <article class="livre">
+          <div class="couverture">
+            <img src="Images/livre3.png" alt="Couverture de The Will of the Many" />
+            <button class="coeur-btn" type="button" aria-label="Favori">
+              <img class="livre-coeur" src="Images/coeur.png" alt="" />
+            </button>
+          </div>
+          <h3>The Will of the Many</h3>
+          <p class="auteur">James Islington</p>
+          <p class="prix">26,50 €</p>
+        </article>
+
+        <article class="livre">
+          <div class="couverture">
+            <img src="Images/livre4.png" alt="Couverture de Wildrose" />
+            <button class="coeur-btn" type="button" aria-label="Favori">
+              <img class="livre-coeur" src="Images/coeur_vide.png" alt="" />
+            </button>
+          </div>
+          <h3>Wildrose</h3>
+          <p class="auteur">Émilie Parizot</p>
+          <p class="prix">17,50 €</p>
+        </article>
+      </div>
+
+      <button class="voir-plus" type="button" aria-expanded="false" aria-controls="livres">
+        <span>Voir plus</span>
+        <svg viewBox="0 0 30 12" aria-hidden="true">
+          <path d="m1 1 14 10L29 1" />
+        </svg>
+      </button>
+    </section>
+  </main>
+
+  <script>
+    const carousel = document.querySelector('.carousel');
+    const track = carousel.querySelector('.carousel-track');
+    const dotsBox = carousel.querySelector('.carousel-dots');
+    const count = track.children.length;
+
+    const current = () => Math.round(track.scrollLeft / track.clientWidth);
+    const goTo = (i) =>
+      track.scrollTo({ left: ((i + count) % count) * track.clientWidth, behavior: 'smooth' });
+
+    const dots = Array.from({ length: count }, (_, i) => {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = 'dot';
+      dot.setAttribute('aria-label', `Image ${i + 1}`);
+      dot.addEventListener('click', () => goTo(i));
+      dotsBox.appendChild(dot);
+      return dot;
+    });
+
+    const update = () =>
+      dots.forEach((dot, i) => dot.classList.toggle('active', i === current()));
+
+    carousel.querySelector('.prev').addEventListener('click', () => goTo(current() - 1));
+    carousel.querySelector('.next').addEventListener('click', () => goTo(current() + 1));
+    track.addEventListener('scroll', update);
+    update();
+
+    const section = document.querySelector('.top_du_moment');
+    const bouton = section.querySelector('.voir-plus');
+
+    bouton.addEventListener('click', () => {
+      const ouvert = section.classList.toggle('ouvert');
+      bouton.setAttribute('aria-expanded', ouvert);
+      bouton.querySelector('span').textContent = ouvert ? 'Voir moins' : 'Voir plus';
+      if (!ouvert) section.scrollIntoView({ behavior: 'smooth' });
+    });
+
+    document.querySelectorAll(".coeur-btn").forEach((bouton) => {
+      const icone = bouton.querySelector(".livre-coeur");
+      let estVide = icone.getAttribute("src").includes("coeur_vide");
+
+      bouton.addEventListener("click", () => {
+        estVide = !estVide;
+        icone.src = estVide
+          ? "Images/coeur_vide.png"
+          : "Images/coeur.png";
       });
+    });
+  </script>
 
-      const update = () =>
-        dots.forEach((dot, i) => dot.classList.toggle('active', i === current()));
+  <nav class="categorie">
+    <ul>
+      <li><a href="../Pages/html/categorie.html"><img src="Images/Version O.svg" alt="Catégorie"></a></li>
+      <li><a href="../Pages/html/categorie.html"><img src="Images/fantasy.svg" alt="Évènements"></a></li>
+      <li><a href="../Pages/html/categorie.html"><img src="Images/queer.svg" alt="La librairie"></a></li>
+      <li><a href="../Pages/html/categorie.html"><img src="Images/romance.svg" alt="Catégorie"></a></li>
+      <li><a href="../Pages/html/categorie.html"><img src="Images/nouveauté.svg" alt="Évènements"></a></li>
+      <li><a href="../Pages/html/categorie.html"><img src="Images/romantasy.svg" alt="La librairie"></a></li>
+      <li><a href="../Pages/html/categorie.html"><img src="Images/dark romance.svg" alt="Évènements"></a></li>
+      <li><a href="../Pages/html/categorie.html"><img src="Images/young.svg" alt="La librairie"></a></li>
+    </ul>
+  </nav>
 
-      carousel.querySelector('.prev').addEventListener('click', () => goTo(current() - 1));
-      carousel.querySelector('.next').addEventListener('click', () => goTo(current() + 1));
-      track.addEventListener('scroll', update);
-      update();
-
-      // Bouton « Voir plus / Voir moins »
-      const section = document.querySelector('.top_du_moment');
-      const bouton = section.querySelector('.voir-plus');
-
-      bouton.addEventListener('click', () => {
-        const ouvert = section.classList.toggle('ouvert');
-        bouton.setAttribute('aria-expanded', ouvert);
-        bouton.querySelector('span').textContent = ouvert ? 'Voir moins' : 'Voir plus';
-        if (!ouvert) section.scrollIntoView({ behavior: 'smooth' });
-      });
-
-      // Cœurs des favoris
-      document.querySelectorAll(".coeur-btn").forEach((bouton) => {
-        const icone = bouton.querySelector(".livre-coeur");
-        let estVide = icone.getAttribute("src").includes("coeur_vide");
-
-        bouton.addEventListener("click", () => {
-          estVide = !estVide;
-          icone.src = estVide
-            ? "Images/coeur_vide.png"
-            : "Images/coeur.png";
-        });
-      });
-    </script>
-
-    <nav class="categorie">
-        <ul>
-            <li><a href="../Pages/html/categorie.html"><img src="Images/Version O.svg" alt="Catégorie"></a></li>
-            <li><a href="../Pages/html/categorie.html"><img src="Images/fantasy.svg" alt="Évènements"></a></li>
-            <li><a href="../Pages/html/categorie.html"><img src="Images/queer.svg" alt="La librairie"></a></li>
-            <li><a href="../Pages/html/categorie.html"><img src="Images/romance.svg" alt="Catégorie"></a></li>
-            <li><a href="../Pages/html/categorie.html"><img src="Images/nouveauté.svg" alt="Évènements"></a></li>
-            <li><a href="../Pages/html/categorie.html"><img src="Images/romantasy.svg" alt="La librairie"></a></li>
-            <li><a href="../Pages/html/categorie.html"><img src="Images/dark romance.svg" alt="Évènements"></a></li>
-            <li><a href="../Pages/html/categorie.html"><img src="Images/young.svg" alt="La librairie"></a></li>
-        </ul>
-    </nav>
+  <a href="newsletter.html" class="newsletter-link">
+    <div class="newsletter-content">
+      <img src="Images/icon_newsletter.png" alt="Newsletter Icon" />
+      <p>ABONNEZ-VOUS À NOTRE NEWSLETTER</p>
+    </div>
+  </a>
 
 
-    <script src="Templates/include.js" data-part="footer"></script>
-  </body>
+  <script src="Templates/include.js" data-part="footer"></script>
+</body>
+
 </html>

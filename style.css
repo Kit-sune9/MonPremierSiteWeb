@@ -7,7 +7,6 @@ body {
   background: #fff;
 }
 
-/* Menu */
 nav ul {
   display: flex;
   flex-wrap: wrap;
@@ -26,7 +25,6 @@ nav a {
 
 nav a:hover { text-decoration: underline; }
 
-/* Carrousel */
 .carousel {
   width: 84%;
   max-width: 1000px;
@@ -50,7 +48,6 @@ nav a:hover { text-decoration: underline; }
   scroll-snap-align: start;
 }
 
-/* switch d'images */
 .carousel-controls,
 .carousel-dots {
   display: flex;
@@ -100,7 +97,6 @@ nav a:hover { text-decoration: underline; }
   background: #111;
 }
 
-/* Top du moment */
 .top_du_moment {
   margin-top: 64px;
   padding: 0 16px 24px;
@@ -119,7 +115,7 @@ nav a:hover { text-decoration: underline; }
 .livres {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center; /* centre aussi la dernière ligne */
+  justify-content: center;
   gap: 32px 48px;
   max-width: 888px;
   margin: 0 auto;
@@ -135,7 +131,6 @@ nav a:hover { text-decoration: underline; }
   border-radius: 12px;
 }
 
-/* Au départ, on cache tout à partir du 4e livre */
 .top_du_moment:not(.ouvert) .livre:nth-child(n + 4) { display: none; }
 
 .couverture {
@@ -187,7 +182,6 @@ nav a:hover { text-decoration: underline; }
   color: #444;
 }
 
-/* Bouton Voir plus / Voir moins */
 .voir-plus {
   display: inline-flex;
   flex-direction: column;
@@ -216,4 +210,32 @@ nav a:hover { text-decoration: underline; }
 .categorie{
     background-color: #133F35;
     margin : 0px;
+}
+
+.newsletter-link {
+  color: #ad9046;
+  text-decoration: none;
+  font-weight: Bold;
+}
+
+.newsletter-content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 6vh;
+  background-color: #ad9046;
+}
+
+.newsletter-content p {
+  font-size: 1rem;
+  margin: 0 10px;
+  color: #ffffff;
+  font-weight: Bold;
+  text-align: center;
+}
+
+.newsletter-content img {
+  height: 1.9rem;
+  margin-right: 10px;
 }
