@@ -56,7 +56,6 @@ body {
 .burger span {
     display: block;
     height: 2px;
-    border-radius: 2px;
     background-color: #FFFFFF;
 }
 
@@ -160,11 +159,6 @@ body {
 .menu-toggle {
     position: absolute;
     opacity: 0;
-}
-
-.menu-toggle:focus-visible, .header-bar .burger {
-    outline: 2px solid #FFFFFF;
-    outline-offset: 6px;
 }
 
 .menu-burger {

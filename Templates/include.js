@@ -29,9 +29,4 @@
 
             script.replaceWith(modele.content);
         })
-        .catch(() => {
-            console.error(
-                `Impossible de charger le ${part}. Ouvre le site avec Live Server (pas en file://).`
-            );
-        });
 })();
